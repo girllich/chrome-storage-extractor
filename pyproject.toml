@@ -1,0 +1,44 @@
+[project]
+name = "chrome-storage-extractor"
+version = "1.0.0"
+description = "A comprehensive Python tool for extracting and analyzing data from Chrome's browser storage (localStorage, cookies, IndexedDB) across all profiles"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "girllich", email = "f@utu.re"}
+]
+keywords = [
+    "chrome", "browser", "storage", "localStorage", "cookies", "indexeddb", 
+    "forensics", "data-extraction", "browser-analysis", "digital-forensics"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators", 
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP :: Browsers",
+    "Topic :: Security",
+    "Topic :: System :: Archiving",
+    "Topic :: Utilities"
+]
+requires-python = ">=3.11"
+dependencies = [
+    "plyvel>=1.5.1",
+    "dfindexeddb>=1.0.0", 
+    "python-dotenv>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/chrome-storage-extractor"
+Repository = "https://github.com/your-username/chrome-storage-extractor"
+Issues = "https://github.com/your-username/chrome-storage-extractor/issues"
+Documentation = "https://github.com/your-username/chrome-storage-extractor/blob/main/README.md"
+
+[project.scripts]
+chrome-storage-extractor = "extract_localstorage:main"
